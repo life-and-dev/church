@@ -24,13 +24,14 @@ You'll find here careful attention to biblical texts, exploration of the early c
 
 I write independently, not affiliated with any church or organization, and without sponsorship. This freedom allows me to follow where God's word leads without institutional constraints or the pressure to conform to denominational boundaries. This doesn't diminish the value of church communities but rather, it allows me to serve as a supplementary resource that explores questions and themes that might fall outside traditional teaching frameworks.
 
-I encourage you to critically evaluate everything you read. Not just on this website, but always pray about any Christian content from any source you receive. I admit that I have been [wrong before](disclaimer.md), and I'll likely make more mistakes. That's why I genuinely invite you to [correct my errors](edit.md) when you spot them. Your wisdom, your insights, and your questions make this a richer resource for everyone who visits.
+I encourage you to critically evaluate everything you read. Not just on this website, but always pray about any Christian content from any source you receive. I admit that I have been [wrong before](disclaimer.md), and I'll likely make more mistakes. That's why I genuinely invite you to correct my errors when you spot them. Your wisdom, your insights, and your questions make this a richer resource for everyone who visits.
 
 ### An Invitation to Explore
 
 Rather than asking you to accept my conclusions, I invite you to examine the Bible for yourself. The content here is designed to point you back to God's word, to raise questions worth pondering, and to provide tools for your own study.
 
 As you explore this site, I encourage you to:
+
 - Test everything against the Scripture (Acts 17:11)
 - Ask the Holy Spirit for wisdom and discernment
 - Engage thoughtfully with ideas that might be new to you

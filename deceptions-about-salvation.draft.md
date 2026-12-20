@@ -354,7 +354,7 @@ Some belief that unless you keep the Jewish feasts, read the Jewish Torah, keep 
 According to the [Athanasian Creed](https://en.wikipedia.org/wiki/Athanasian_Creed) you will "perish everlastingly" if you do not believe in
 
 * the [Trinity](https://son.ofgod.info/trinity)
-* that [Jesus is the Almighty God](https://son.ofgod.info/nature)
+* that [Jesus is the Almighty God](https://son.ofgod.info/divine)
 * that [Jesus is equal to the Father](https://son.ofgod.info/divine/similarities)
 
 [The creed was declared by the Catholic Church](evolution.md) to condemn their enemies like the [Visigothic](https://en.wikipedia.org/wiki/Visigoths) and [Ostrogoth](https://en.wikipedia.org/wiki/Ostrogoths) Christian nations who rejected the Trinity doctrines. After the fall of these [Arian](https://en.wikipedia.org/wiki/Arianism) nations in sixth century, [the Roman Catholicism became the standard](evolution/380-state-religion.md) religion in the Roman Empire. Today, many modern Christian churches (including non-Catholic churches like the Protestant and Angelical) still fanatically belief this creed.

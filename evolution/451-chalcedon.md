@@ -11,7 +11,7 @@ The Council of Chalcedon met in 451 to settle a question that had divided Christ
 
 ## Why the Council Met
 
-Earlier councils had already called Jesus the Son of God and spoke of him as ***[divine and human](https://son.ofgod.info/nature)***. The dispute was how those claims fitted together. Church leaders wanted to **protect two convictions at once**:
+Earlier councils had already called Jesus the Son of God and spoke of him as ***[divine and human](https://son.ofgod.info/dual-nature)***. The dispute was how those claims fitted together. Church leaders wanted to **protect two convictions at once**:
 
 1. Jesus was **one Christ**, not two separate sons or agents.
 2. The **humanity of Jesus was real**, not lost or changed by union with divinity.

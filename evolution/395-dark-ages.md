@@ -41,7 +41,7 @@ While no Arian nations survived as distinct political entities, [Arianism persis
 
 ## Comparison of belief systems
 
-The transition from Arianism to Nicene orthodoxy was a significant theological shift. These two systems held different views on [the nature of Jesus](https://son.ofgod.info/nature).
+The transition from Arianism to Nicene orthodoxy was a significant theological shift. These two systems held different views on [the nature of Jesus](https://son.ofgod.info/dual-nature).
 
 The decline and eventual disappearance of Arian nations had a profound effect on the development of Christianity. With the fall of these kingdoms, the [Nicene Creed](325-nicaea-creed.md) and the doctrine of the [Trinity](https://son.ofgod.info/trinity) became the dominant and virtually unchallenged standards of faith in Western Europe. The separate church hierarchies that had served Arian elites were abolished, leading to a more unified religious landscape under the authority of the [Catholic Church](https://en.wikipedia.org/wiki/Catholic_Church).
 
