@@ -9,10 +9,12 @@ keywords: theological terminology, philosophy, theology, Christian jargon, Chris
 | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Christian](terms/christian.md)                     | A devoted follower of Christ.                                                                                                                     |
 | [Church](terms/church.md)                           | Originally "the body called to go out" (to continue Jesus's work), but now it means the assembly of Christians gathered inside a Church Building. |
+| [Communion](terms/communion.md)                     | Fellowship through shared bread and wine in remembrance of Jesus Christ's sacrifice.                                                              |
 | [Faith Manifestation](terms/faith-manifestation.md) | Explanations why great faith produces positive results.                                                                                           |
 | [Mystery](terms/mystery.md)                         | A theological term often used to defend illogical doctrines.                                                                                      |
 | [Saints](terms/saints.md)                           | Originally referred to all believers, but it evolved to become an official church title for select individuals.                                   |
 | [The Lord's Day](terms/sundays.md)                  | The Christian day of rest which replaced the Sabbath.                                                                                             |
+| [The Lord's Supper](terms/communion.md)             | Fellowship through shared bread and wine in remembrance of Jesus Christ's sacrifice.                                                              |
 | [Tithing](terms/tithing.md)                         | The obligation to pay the church 10% of your income.                                                                                              |
 
 ## Philosophical Terms
